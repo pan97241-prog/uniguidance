@@ -17,7 +17,7 @@
     {
       id: 'stu-1',
       role: 'student',
-      name: 'Aung Kyaw Min',
+      name: 'Htoo Htoo',
       email: 'student@unifind.edu',
       password: 'student123',
       phone: '+95 9 4210 88912',
