@@ -1,0 +1,149 @@
+University campus photographs packaged for offline use. Source files are from Wikimedia Commons.
+
+u1 / images/university-u1.jpg
+File:CAMPUS PLAZA, Komaba Campus, University of Tokyo.jpg
+Author: Tokyo538
+License: CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Source: https://commons.wikimedia.org/wiki/File:CAMPUS_PLAZA,_Komaba_Campus,_University_of_Tokyo.jpg
+
+u2 / images/university-u2.jpg
+File:Kyoto University Campus.jpg
+Author: Soraie8288
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Kyoto_University_Campus.jpg
+
+u3 / images/university-u3.jpg
+File:Osaka University Minoh Campus 2021-08 ac (1).jpg
+Author: Asturio Cantabrio
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Osaka_University_Minoh_Campus_2021-08_ac_(1).jpg
+
+u4 / images/university-u4.jpg
+File:Kawauchi campus of Tohoku University 20220910a.jpg
+Author: 掬茶
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Kawauchi_campus_of_Tohoku_University_20220910a.jpg
+
+u5 / images/university-u5.jpg
+File:Nagoya university.jpg
+Author: Bernat Agullo
+License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0
+Source: https://commons.wikimedia.org/wiki/File:Nagoya_university.jpg
+
+u6 / images/university-u6.jpg
+File:Open Learning Plaza, Ito Campus, Kyushu University 20180903.jpg
+Author: 新幹線
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Open_Learning_Plaza,_Ito_Campus,_Kyushu_University_20180903.jpg
+
+u7 / images/university-u7.jpg
+File:Gingko Ave. in Fall.jpg
+Author: HokudaiENG
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Gingko_Ave._in_Fall.jpg
+
+u8 / images/university-u8.jpg
+File:Waseda University 2014.JPG
+Author: Kakidai
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Waseda_University_2014.JPG
+
+u9 / images/university-u9.jpg
+File:Courtyard walkway of West School Building of Keio University in Minato, Tokyo.jpg
+Author: Syced
+License: CC0 — http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Source: https://commons.wikimedia.org/wiki/File:Courtyard_walkway_of_West_School_Building_of_Keio_University_in_Minato,_Tokyo.jpg
+
+u10 / images/university-u10.jpg
+File:West Building 1 - Ookayama Campus, the Institute of Science Tokyo.jpg
+Author: Kakidai
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:West_Building_1_-_Ookayama_Campus,_the_Institute_of_Science_Tokyo.jpg
+
+u11 / images/university-u11.jpg
+File:Seoul National University Yeongeon Campus at Naksan Park view.jpg
+Author: U2em
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
+Source: https://commons.wikimedia.org/wiki/File:Seoul_National_University_Yeongeon_Campus_at_Naksan_Park_view.jpg
+
+u12 / images/university-u12.jpg
+File:KAIST's campus road.jpg
+Author: AhmadElq
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:KAIST%27s_campus_road.jpg
+
+u13 / images/university-u13.jpg
+File:Yonsei University campus.jpg
+Author: Christian Bolz
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Yonsei_University_campus.jpg
+
+u14 / images/university-u14.jpg
+File:Korea University.jpg
+Author: Goodbye4ever
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Korea_University.jpg
+
+u15 / images/university-u15.jpg
+File:GIFT POSTECH New Building.jpg
+Author: Graduate Institute of Ferrous Technology
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
+Source: https://commons.wikimedia.org/wiki/File:GIFT_POSTECH_New_Building.jpg
+
+u16 / images/university-u16.jpg
+File:Sungkyunkwan University campus.jpg
+Author: Adil
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Sungkyunkwan_University_campus.jpg
+
+u17 / images/university-u17.jpg
+File:Hanyang University 008.JPG
+Author: myself ( User:Piotrus )
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
+Source: https://commons.wikimedia.org/wiki/File:Hanyang_University_008.JPG
+
+u18 / images/university-u18.jpg
+File:UNIST campus 2015.jpg
+Author: Jongbhak
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
+Source: https://commons.wikimedia.org/wiki/File:UNIST_campus_2015.jpg
+
+u19 / images/university-u19.jpg
+File:KHU Seoul Campus.jpg
+Author: វ័ណថារិទ្ធ
+License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
+Source: https://commons.wikimedia.org/wiki/File:KHU_Seoul_Campus.jpg
+
+u20 / images/university-u20.jpg
+File:Ewha Womans University Campus new.jpg
+Author: Christian Bolz
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Source: https://commons.wikimedia.org/wiki/File:Ewha_Womans_University_Campus_new.jpg
+
+
+
+University website icons saved locally from Google's favicon service:
+university-logo-u1.png: Google favicon for www.u-tokyo.ac.jp
+university-logo-u2.png: Google favicon for www.kyoto-u.ac.jp
+university-logo-u3.png: Google favicon for www.osaka-u.ac.jp
+university-logo-u4.png: Google favicon for www.tohoku.ac.jp
+university-logo-u5.png: Google favicon for en.nagoya-u.ac.jp
+university-logo-u6.png: Google favicon for www.kyushu-u.ac.jp
+university-logo-u8.png: Google favicon for www.waseda.jp
+university-logo-u9.png: Google favicon for www.keio.ac.jp
+university-logo-u10.png: Google favicon for www.isct.ac.jp
+university-logo-u11.png: Google favicon for en.snu.ac.kr
+university-logo-u12.png: Google favicon for www.kaist.ac.kr
+university-logo-u13.png: Google favicon for www.yonsei.ac.kr
+university-logo-u14.png: Google favicon for www.korea.edu
+university-logo-u15.png: Google favicon for www.postech.ac.kr
+university-logo-u16.png: Google favicon for www.skku.edu
+university-logo-u17.png: Google favicon for www.hanyang.ac.kr
+university-logo-u18.png: Google favicon for www.unist.ac.kr
+university-logo-u19.png: Google favicon for www.khu.ac.kr
+university-logo-u20.png: Google favicon for www.ewha.ac.kr
+
+
+University icon: Hokkaido University symbol (Wikimedia Commons), Public domain. https://commons.wikimedia.org/wiki/File:Hokkaido_University_symbol.svg
+
+

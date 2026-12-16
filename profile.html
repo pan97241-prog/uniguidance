@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Profile — UniFind</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-page="profile">
+    <div id="site-header"></div>
+    <main class="container section profile-page">
+      <section class="profile-heading-card">
+        <span class="profile-avatar profile-avatar-large" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.5-4 3.1-6 7.2-6s6.7 2 7.2 6"></path></svg></span>
+        <div><p class="eyebrow">UniFind</p><h1>Student Profile</h1><p>Manage your study preferences and open your personal dashboard.</p></div>
+      </section>
+      <section class="profile-dashboard-card">
+        <div><h2>Student Dashboard</h2><p>View your saved items, application progress, and student overview.</p></div>
+        <a id="profile-dashboard-link" class="btn btn-primary" href="student-dashboard.html">Open Student Dashboard</a>
+      </section>
+      <form id="profile-form" class="form-panel">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input name="name" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input name="email" type="email" required>
+          </div>
+          <div class="form-group">
+            <label>Home Country</label>
+            <input name="country">
+          </div>
+          <div class="form-group">
+            <label>Target Degree</label>
+            <input name="degree">
+          </div>
+          <div class="full">
+            <button type="submit" class="btn btn-primary">Save Profile</button>
+          </div>
+        </div>
+      </form>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

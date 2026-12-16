@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Eligibility Checker — UniFind</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-page="eligibility">
+    <div id="site-header"></div>
+    <main class="container section">
+      <h1 data-i18n="eligTitle">Scholarship Eligibility Checker</h1>
+      <p data-i18n="eligSubtitle"></p>
+      <p class="alert-box alert-info" data-i18n="eligDisclaimer">This is an indicative screening tool, not an official eligibility decision. Confirm each award with its provider.</p>
+      <form id="eligibility-form" class="form-panel" style="margin-bottom:28px;">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="f-nat" data-i18n="lblNationality">Nationality</label>
+            <input id="f-nat" name="nationality" placeholder="e.g. Myanmar" required>
+          </div>
+          <div class="form-group">
+            <label for="f-edu" data-i18n="lblCurrentEdu">Current Education Level</label>
+            <select id="f-edu" name="currentEdu" required>
+              <option value="">Select</option>
+              <option value="High School Graduate">High School / Matriculation</option>
+              <option value="Undergraduate Student">Undergraduate Student</option>
+              <option value="Bachelor Graduate">Bachelor Graduate</option>
+              <option value="Master / PhD">Master / PhD</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="f-gpa" data-i18n="lblGpa">GPA</label>
+            <input id="f-gpa" name="gpa" type="number" step="0.01" min="0" max="4" placeholder="e.g. 3.45">
+          </div>
+          <div class="form-group">
+            <label for="f-country" data-i18n="lblCountry">Preferred Study Country</label>
+            <select id="f-country" name="country" required>
+              <option value="">Select country</option>
+              <option value="Japan">Japan</option>
+              <option value="South Korea">South Korea</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="f-deg" data-i18n="lblTargetDegree">Desired Degree Level</label>
+            <select id="f-deg" name="degreeLevel" required>
+              <option value="">Select degree</option>
+              <option value="Undergraduate">Undergraduate</option>
+              <option value="Graduate">Graduate</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="f-field" data-i18n="lblField">Field of Study</label>
+            <input id="f-field" name="fieldOfStudy" placeholder="e.g. Computer Science, Engineering">
+          </div>
+          <div class="form-group">
+            <label for="f-eng" data-i18n="lblEnglish">English / Language Proficiency</label>
+            <select id="f-eng" name="english">
+              <option value="none">None / Not tested yet</option>
+              <option value="IELTS / TOEFL">IELTS / TOEFL</option>
+              <option value="JLPT N2/N1">JLPT N2 / N1</option>
+              <option value="TOPIK">TOPIK</option>
+              <option value="Conversational">Conversational / School Medium</option>
+            </select>
+          </div>
+          <div class="form-group" id="japan-enrollment-question">
+            <label for="f-jp" data-i18n="lblEnrolledJapan">Currently enrolled full-time at a university in Japan?</label>
+            <select id="f-jp" name="enrolledJapan">
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+          <div class="full" style="display:flex;gap:12px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary" data-i18n="btnFindMatches">Check My Eligibility →</button>
+            <button type="button" id="btn-reset-elig" class="btn btn-outline" data-i18n="btnReset">Reset Form</button>
+          </div>
+        </div>
+      </form>
+      <div id="eligibility-result"></div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

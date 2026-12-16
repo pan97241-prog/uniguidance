@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>UniFind: University & Scholarship Guidance Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-page="home">
+    <div id="site-header"></div>
+    <main>
+      <section class="hero-landing hero-landing-clean">
+        <div class="container hero-showcase-layout">
+          <div class="hero-center">
+            <span class="hero-pill" data-i18n="heroBadge">University & Scholarship Guidance Platform</span>
+            <h1 class="hero-title"><span data-i18n="heroTitle1">Find Your University.</span><br><span class="hero-accent" data-i18n="heroTitle2">Plan Your Scholarship.</span></h1>
+            <p data-i18n="heroDesc" class="hero-lead"></p>
+            <form id="home-search-form" class="hero-search">
+              <div class="home-search-types" role="group" aria-label="Search category">
+                <button type="button" class="home-type-btn active" data-search-type="universities" aria-pressed="true" data-i18n="navUniversities">Universities</button>
+                <button type="button" class="home-type-btn" data-search-type="scholarships" aria-pressed="false" data-i18n="navScholarships">Scholarships</button>
+              </div>
+              <input id="home-search-input" data-i18n-placeholder="searchPlaceholder" placeholder="Search universities, cities, or majors...">
+              <button type="submit" class="btn btn-primary" data-i18n="searchBtn">Search</button>
+            </form>
+          </div>
+          <div class="hero-photo-collage" aria-label="Real university campus photographs">
+            <a class="hero-campus-photo hero-campus-main" href="browse.html?type=universities" aria-label="Browse universities"><img src="images/university-u1.jpg" alt="Komaba campus plaza at the University of Tokyo"><span><strong>The University of Tokyo</strong><small data-i18n="campusTokyo">Komaba Campus · Tokyo</small></span></a>
+            <a class="hero-campus-photo hero-campus-upper" href="browse.html?type=universities" aria-label="Browse universities"><img src="images/university-u4.jpg" alt="Kawauchi campus at Tohoku University"><span><strong>Tohoku University</strong><small data-i18n="campusTohoku">Kawauchi Campus · Sendai</small></span></a>
+            <a class="hero-campus-photo hero-campus-lower" href="browse.html?type=universities" aria-label="Browse universities"><img src="images/university-u13.jpg" alt="Yonsei University campus in Seoul"><span><strong>Yonsei University</strong><small data-i18n="campusYonsei">Seoul · South Korea</small></span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tight">
+        <div class="container">
+          <div class="stats-grid stats-grid-compact">
+            <div class="stat-card"><strong id="stat-uni-count">20</strong><span data-i18n="statUnis">Universities Listed</span></div>
+            <div class="stat-card"><strong id="stat-sch-count">20</strong><span data-i18n="statSchs">Scholarships Listed</span></div>
+            <div class="stat-card"><strong>2</strong><span data-i18n="statCountries">Study Destinations</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:8px;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="eyebrowExplore">Explore</p>
+              <h2 style="margin:0;" data-i18n="secFeaturedUnis">Featured Universities</h2>
+            </div>
+            <a class="btn btn-outline" href="browse.html?type=universities" data-i18n="viewAllUnis">View All Universities</a>
+          </div>
+          <div class="card-grid" id="featured-unis"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="eyebrowFunding">Scholarships</p>
+              <h2 style="margin:0;" data-i18n="secFeaturedSchs">Featured Scholarships</h2>
+            </div>
+            <a class="btn btn-outline" href="browse.html?type=scholarships" data-i18n="viewAllSchs">View All Scholarships</a>
+          </div>
+          <div class="card-grid" id="featured-scholarships"></div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

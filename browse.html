@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Browse - UniFind</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-page="browse">
+    <div id="site-header"></div>
+    <main class="container section">
+      <h1 id="browse-title">Explore Universities</h1>
+      <div class="form-panel" style="margin-bottom:24px;">
+        <div class="form-grid browse-filter-grid">
+          <div class="form-group">
+            <label>Search</label>
+            <input id="browse-q" placeholder="Name, city, program...">
+          </div>
+          <div class="form-group">
+            <label>Country</label>
+            <select id="browse-country">
+              <option value="">All Countries</option>
+              <option value="Japan">Japan</option>
+              <option value="South Korea">South Korea</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Level</label>
+            <select id="browse-level">
+              <option value="">All Levels</option>
+              <option value="Undergraduate">Undergraduate</option>
+              <option value="Graduate">Graduate</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="card-grid" id="browse-grid"></div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
+
