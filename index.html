@@ -23,15 +23,29 @@
                 <button type="button" class="home-type-btn active" data-search-type="universities" aria-pressed="true" data-i18n="navUniversities">Universities</button>
                 <button type="button" class="home-type-btn" data-search-type="scholarships" aria-pressed="false" data-i18n="navScholarships">Scholarships</button>
               </div>
-              <input id="home-search-input" data-i18n-placeholder="searchPlaceholder" placeholder="Search universities, cities, or majors...">
-              <button type="submit" class="btn btn-primary" data-i18n="searchBtn">Search</button>
+              <div class="hero-search-field">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+                <input id="home-search-input" data-i18n-placeholder="searchPlaceholder" placeholder="Search universities, cities, or majors...">
+                <button type="submit" class="btn btn-primary" data-i18n="searchBtn">Search</button>
+              </div>
             </form>
+            <div class="hero-destination"><span></span><strong data-i18n="heroDestinations">Japan · South Korea</strong></div>
           </div>
-          <div class="hero-photo-collage" aria-label="Real university campus photographs">
-            <a class="hero-campus-photo hero-campus-main" href="browse.html?type=universities" aria-label="Browse universities"><img src="images/university-u1.jpg" alt="Komaba campus plaza at the University of Tokyo"><span><strong>The University of Tokyo</strong><small data-i18n="campusTokyo">Komaba Campus · Tokyo</small></span></a>
-            <a class="hero-campus-photo hero-campus-upper" href="browse.html?type=universities" aria-label="Browse universities"><img src="images/university-u4.jpg" alt="Kawauchi campus at Tohoku University"><span><strong>Tohoku University</strong><small data-i18n="campusTohoku">Kawauchi Campus · Sendai</small></span></a>
-            <a class="hero-campus-photo hero-campus-lower" href="browse.html?type=universities" aria-label="Browse universities"><img src="images/university-u13.jpg" alt="Yonsei University campus in Seoul"><span><strong>Yonsei University</strong><small data-i18n="campusYonsei">Seoul · South Korea</small></span></a>
-          </div>
+          <aside class="hero-plan-card" aria-label="Planning tools">
+            <div class="hero-plan-heading">
+              <span class="hero-plan-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V7l8-4 8 4v13"></path><path d="M8 20v-7h8v7M8 9h8"></path></svg></span>
+              <div><small data-i18n="planEyebrow">Plan your study</small><strong data-i18n="planTitle">Three simple steps</strong></div>
+            </div>
+            <a class="hero-plan-step" href="browse.html?type=universities">
+              <span>01</span><div><strong data-i18n="planStep1Title">Discover</strong><small data-i18n="planStep1Text">Browse 20 universities</small></div><b aria-hidden="true">→</b>
+            </a>
+            <a class="hero-plan-step" href="eligibility-checker.html">
+              <span>02</span><div><strong data-i18n="planStep2Title">Check</strong><small data-i18n="planStep2Text">Estimate scholarship matches</small></div><b aria-hidden="true">→</b>
+            </a>
+            <a class="hero-plan-step" href="compare.html">
+              <span>03</span><div><strong data-i18n="planStep3Title">Compare</strong><small data-i18n="planStep3Text">Choose with clear criteria</small></div><b aria-hidden="true">→</b>
+            </a>
+          </aside>
         </div>
       </section>
 

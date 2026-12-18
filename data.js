@@ -15,6 +15,14 @@ UNIFIND.i18n = {
     heroTitle2: "Plan Your Scholarship.",
     heroDesc: "Explore campuses, compare scholarships, and find your next step for studying in Japan or South Korea.",
     heroDestinations: "Japan · South Korea",
+    planEyebrow: "Plan your study",
+    planTitle: "Three simple steps",
+    planStep1Title: "Discover",
+    planStep1Text: "Browse 20 universities",
+    planStep2Title: "Check",
+    planStep2Text: "Estimate scholarship matches",
+    planStep3Title: "Compare",
+    planStep3Text: "Choose with clear criteria",
     searchPlaceholder: "Search universities, cities, or majors...",
     searchBtn: "Search",
     btnCheckElig: "Check Eligibility",
@@ -91,6 +99,14 @@ UNIFIND.i18n = {
     heroTitle2: "ပညာသင်ဆုအတွက် စီစဉ်ပါ။",
     heroDesc: "ဂျပန်နှင့် တောင်ကိုရီးယားရှိ ကျောင်းဝန်းများနှင့် ပညာသင်ဆုများကို လေ့လာနှိုင်းယှဉ်ပြီး နောက်တစ်ဆင့်ကို စီစဉ်ပါ။",
     heroDestinations: "ဂျပန် · တောင်ကိုရီးယား",
+    planEyebrow: "သင်ကြားရေး စီစဉ်ပါ",
+    planTitle: "ရိုးရှင်းသော အဆင့် ၃ ဆင့်",
+    planStep1Title: "လေ့လာပါ",
+    planStep1Text: "တက္ကသိုလ် ၂၀ ကို ကြည့်ပါ",
+    planStep2Title: "စစ်ဆေးပါ",
+    planStep2Text: "ပညာသင်ဆုကိုက်ညီမှု ခန့်မှန်းပါ",
+    planStep3Title: "နှိုင်းယှဉ်ပါ",
+    planStep3Text: "အချက်ပြားများဖြင့် ရွေးချယ်ပါ",
     searchPlaceholder: "တက္ကသိုလ်၊ မြို့၊ သို့မဟုတ် မေဂျာ ရှာဖွေရန်...",
     searchBtn: "ရှာဖွေရန်",
     btnCheckElig: "အရည်အချင်း စစ်ဆေးရန်",
@@ -1151,7 +1167,6 @@ UNIFIND.mmSchs = {
     category: "တက္ကသိုလ်ပညာသင်ဆု"
   }
 };
-
 
 
 
